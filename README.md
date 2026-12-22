@@ -1,6 +1,6 @@
 # Greetings, and welcome 👋
 
-## Call me Timothy, the person who breaks customer-facing AI agents so you don't find out the hard way
+## Call me Team-Thy, the person who breaks customer-facing AI agents so you don't find out the hard way
 
 I test the AI agents that talk to customers, to see how they lose money, leak data, or hand over an account. Then I write each failure up as a script anyone can rerun. A refund bot that follows the chat instead of the rules costs a real company real money.
 
