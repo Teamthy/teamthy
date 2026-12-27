@@ -11,7 +11,7 @@ I test the AI agents that talk to customers, to see how they lose money, leak da
 **Currently**
 
 - Growing [agent-failure-tests](https://github.com/Teamthy/agent-failure-tests), now 58 failure cases with 354 scenarios. No API key and no network needed to run them.
-- Testing customer-facing agents for teams that let their agent refund, cancel, or change an account. Details below.
+- Testing customer-facing agents for teams that let their agent refund, cancel, or change an account.
 
 **How to reach me** on [LinkedIn](https://www.linkedin.com/in/olusanya-timothy) or [Substack](https://olusanyatimothy.substack.com)
 
@@ -39,11 +39,6 @@ I test the AI agents that talk to customers, to see how they lose money, leak da
 
 ## Work with me
 
-If your team ships an agent that can refund, cancel, or change a customer's account, I can test it.
-
-- **Case pack.** You pick one claim your product makes. I write twelve cases against it and tell you the verdict I expect before I run anything. In five working days you get a short report. Every fail comes with a file you can rerun.
-- **Five-Day Break Test.** Twenty cases fitted to what your agent can really do. The first confirmed fail reaches you within 48 hours. Day five brings the full report, and one retest after your fix.
-
-Every result is a sample. A clean run means those cases did not land, and the report says so on page one. To start, message me on LinkedIn and tell me what your agent can do.
+Red team testing through DUNIN7, opening soon.
 
 ![Profile views](https://komarev.com/ghpvc/?username=Teamthy&label=Profile%20views&color=84b817&style=flat)
